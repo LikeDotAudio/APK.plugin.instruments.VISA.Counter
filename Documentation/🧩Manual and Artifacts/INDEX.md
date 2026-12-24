@@ -8,6 +8,7 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — INSTRUMENT.Counter |
+| [INTERFACES.md](INTERFACES.md) | APK.plugin.instruments.VISA.Counter — interfaces and deployment |
 | [SDK.md](SDK.md) | SDK — INSTRUMENT.Counter |
 | [SMOKE.md](SMOKE.md) | Smoke test — INSTRUMENT.Counter |
 | [SDK/](SDK/) | folder |
